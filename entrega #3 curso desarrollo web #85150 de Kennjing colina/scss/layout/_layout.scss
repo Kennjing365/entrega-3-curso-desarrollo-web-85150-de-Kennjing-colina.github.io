@@ -1,0 +1,67 @@
+// ===== NAVBAR =====
+.navbar {
+    background: linear-gradient(90deg, rgba(118,117,117,.35), rgba(0,0,0,.15));
+    backdrop-filter: blur(6px);
+
+    .nav-link {
+    color: $muted;
+    font-weight: 600;
+
+    &:hover {
+    color: $white;
+        }
+    }
+}
+
+.barra_principal {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    gap: 2rem;
+}
+
+// ===== HEADER =====
+.header {
+    position: relative;
+    margin-top: 20px;
+    background-image: url('../img/banner.png');
+    background-size: cover;
+    background-position: center;
+    min-height: 380px;
+
+    @include flex-center;
+
+    .header_texto {
+    z-index: 2;
+    padding: 3rem 1rem;
+
+    h1 {
+        font-family: $fuente-pt;
+            color: $accent-gold;
+        font-size: 4.1rem;
+        letter-spacing: .4px;
+    }
+
+    p {
+        color: white;
+        font-family: $fuente-pt;
+        font-size: 3rem;
+        }
+    }
+}
+
+.btn-cta {
+    @include gradient-btn;
+}
+
+// ===== FOOTER =====
+.pie_page {
+    background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(0,0,0,.12));
+    border-top: 1px solid rgba(255,255,255,.03);
+}
+
+.boton_footer_1 {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,.06);
+    color: $muted;
+}

@@ -1,0 +1,44 @@
+// ===== RESPONSIVE HEADER =====
+@media (max-width: 768px) {
+    .header_texto {
+        h1 { font-size: 2.4rem; }
+        p { font-size: 1.4rem; }
+    }
+}
+
+// ===== RESPONSIVE TARJETAS =====
+@media (max-width: 768px) {
+    .tarjeta {
+        flex-direction: column;
+        text-align: center;
+
+    .tarjeta-img {
+        width: 100%;
+        height: 200px;
+        }
+    }
+}
+
+// ===== RESPONSIVE GALERÍA =====
+@media (max-width: 768px) {
+    .galeria {
+        grid-auto-rows: 200px;
+
+    .item1, .item4 {
+        grid-column: span 1;
+        grid-row: span 1;
+        }
+    }
+}
+
+// ===== RESPONSIVE RESEÑAS =====
+@media (max-width: 768px) {
+    .reseña-card {
+        flex-direction: column;
+        text-align: center;
+
+    .reseña-img {
+        margin-bottom: 10px;
+        }
+    }
+}

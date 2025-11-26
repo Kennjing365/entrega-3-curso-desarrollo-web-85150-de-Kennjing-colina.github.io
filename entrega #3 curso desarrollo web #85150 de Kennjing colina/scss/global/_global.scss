@@ -1,0 +1,20 @@
+// ===== RESET & GLOBALES =====
+html { font-size: 62.5%; }
+
+body {
+    font-family: $fuente-principal;
+    font-size: 1.6rem;
+    color: $white;
+    background: linear-gradient(180deg, $bg-900 0%, #071017 100%);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+    @include hover-scale;
+    transition: transform .4s ease, box-shadow .4s ease;
+
+&:hover {
+    box-shadow: 0 0 20px rgba(255,255,255,0.2);
+    }
+}
